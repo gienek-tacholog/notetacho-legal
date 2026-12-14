@@ -1,21 +1,461 @@
 {
- "v": 1,
+ "countries": {
+  "AD": {
+   "cams": 11,
+   "checked": false,
+   "file": "cam_ad.json",
+   "kb": 2,
+   "osm": "2026-12-14T09:07:55Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-b0164be2"
+  },
+  "AL": {
+   "cams": 24,
+   "checked": false,
+   "file": "cam_al.json",
+   "kb": 3,
+   "osm": "2026-12-14T09:08:53Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-d7924bc5"
+  },
+  "AT": {
+   "cams": 1433,
+   "checked": true,
+   "file": "cam_at.json",
+   "kb": 155,
+   "osm": "2026-12-14T09:08:53Z",
+   "sections": 10,
+   "st": "allow",
+   "ver": "20261214-7b4388c4"
+  },
+  "BA": {
+   "cams": 244,
+   "checked": true,
+   "file": "cam_ba.json",
+   "fine": {
+    "en": "a fine (amount not confirmed)",
+    "pl": "mandat (wysokość niepotwierdzona)",
+    "ru": "штраф (размер не подтверждён)"
+   },
+   "kb": 27,
+   "osm": "2026-12-14T09:11:57Z",
+   "sections": 0,
+   "st": "risk",
+   "ver": "20261214-fa72f885"
+  },
+  "BE": {
+   "cams": 1643,
+   "checked": true,
+   "file": "cam_be.json",
+   "kb": 209,
+   "osm": "2026-12-14T09:14:58Z",
+   "sections": 140,
+   "st": "allow",
+   "ver": "20261214-dd7f2a26"
+  },
+  "BG": {
+   "cams": 81,
+   "checked": false,
+   "file": "cam_bg.json",
+   "kb": 9,
+   "osm": "2026-12-14T09:15:58Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-9d9f5aef"
+  },
+  "BY": {
+   "cams": 570,
+   "checked": true,
+   "file": "cam_by.json",
+   "fine": {
+    "en": "a fine (amount not confirmed)",
+    "pl": "mandat (wysokość niepotwierdzona)",
+    "ru": "штраф (размер не подтверждён)"
+   },
+   "kb": 77,
+   "osm": "2026-12-14T09:15:58Z",
+   "sections": 34,
+   "st": "risk",
+   "ver": "20261214-ea72e46f"
+  },
+  "CH": {
+   "checked": true,
+   "st": "off"
+  },
+  "CY": {
+   "cams": 235,
+   "checked": true,
+   "file": "cam_cy.json",
+   "fine": {
+    "en": "a fine (amount not confirmed)",
+    "pl": "mandat (wysokość niepotwierdzona)",
+    "ru": "штраф (размер не подтверждён)"
+   },
+   "kb": 27,
+   "osm": "2026-12-14T09:19:06Z",
+   "sections": 0,
+   "st": "risk",
+   "ver": "20261214-c42717fd"
+  },
+  "CZ": {
+   "cams": 1347,
+   "checked": true,
+   "file": "cam_cz.json",
+   "kb": 194,
+   "osm": "2026-12-14T09:19:06Z",
+   "sections": 160,
+   "st": "allow",
+   "ver": "20261214-77f46c79"
+  },
+  "DE": {
+   "cams": 5204,
+   "checked": true,
+   "file": "cam_de.json",
+   "fine": {
+    "en": "€75 + 1 point",
+    "pl": "75 € + 1 punkt",
+    "ru": "75 € + 1 балл"
+   },
+   "kb": 562,
+   "osm": "2026-12-14T09:24:05Z",
+   "sections": 15,
+   "st": "risk",
+   "ver": "20261214-19b1edc9"
+  },
+  "DK": {
+   "cams": 25,
+   "checked": false,
+   "file": "cam_dk.json",
+   "kb": 3,
+   "osm": "2026-12-14T09:27:06Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-a7d4d321"
+  },
+  "EE": {
+   "cams": 88,
+   "checked": false,
+   "file": "cam_ee.json",
+   "kb": 10,
+   "osm": "2026-12-14T09:28:09Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-0848bbe9"
+  },
+  "ES": {
+   "cams": 2569,
+   "checked": true,
+   "file": "cam_es.json",
+   "kb": 371,
+   "osm": "2026-12-14T09:28:09Z",
+   "sections": 323,
+   "st": "allow",
+   "ver": "20261214-2badc7d3"
+  },
+  "FI": {
+   "cams": 928,
+   "checked": false,
+   "file": "cam_fi.json",
+   "kb": 98,
+   "osm": "2026-12-14T09:32:20Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-19a1c41c"
+  },
+  "FR": {
+   "cams": 3948,
+   "checked": true,
+   "file": "cam_fr.json",
+   "kb": 426,
+   "osm": "2026-12-14T11:51:59Z",
+   "sections": 40,
+   "st": "zone",
+   "ver": "20261214-756ad114"
+  },
+  "GB": {
+   "cams": 3520,
+   "checked": true,
+   "file": "cam_gb.json",
+   "kb": 385,
+   "osm": "2026-12-14T12:01:15Z",
+   "sections": 42,
+   "st": "allow",
+   "ver": "20261214-c42d1589"
+  },
+  "GR": {
+   "cams": 423,
+   "checked": false,
+   "file": "cam_gr.json",
+   "kb": 42,
+   "osm": "2026-12-14T12:18:36Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-4811514f"
+  },
+  "HR": {
+   "cams": 1039,
+   "checked": false,
+   "file": "cam_hr.json",
+   "kb": 117,
+   "osm": "2026-12-14T12:09:29Z",
+   "sections": 1,
+   "st": "allow",
+   "ver": "20261214-fbfbd121"
+  },
+  "HU": {
+   "cams": 556,
+   "checked": false,
+   "file": "cam_hu.json",
+   "kb": 62,
+   "osm": "2026-12-14T13:45:58Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-73ab99d4"
+  },
+  "IE": {
+   "cams": 21,
+   "checked": true,
+   "file": "cam_ie.json",
+   "kb": 5,
+   "osm": "2026-12-14T12:19:36Z",
+   "sections": 5,
+   "st": "allow",
+   "ver": "20261214-763f2f44"
+  },
+  "IS": {
+   "cams": 19,
+   "checked": false,
+   "file": "cam_is.json",
+   "kb": 4,
+   "osm": "2026-12-14T12:44:05Z",
+   "sections": 6,
+   "st": "allow",
+   "ver": "20261214-9f4f7866"
+  },
+  "IT": {
+   "cams": 5244,
+   "checked": true,
+   "file": "cam_it.json",
+   "kb": 573,
+   "osm": "2026-12-14T11:54:01Z",
+   "sections": 63,
+   "st": "allow",
+   "ver": "20261214-55ea0f04"
+  },
+  "LI": {
+   "checked": true,
+   "st": "off"
+  },
+  "LT": {
+   "cams": 372,
+   "checked": false,
+   "file": "cam_lt.json",
+   "kb": 83,
+   "osm": "2026-12-14T12:39:55Z",
+   "sections": 183,
+   "st": "allow",
+   "ver": "20261214-9fe01074"
+  },
+  "LU": {
+   "cams": 37,
+   "checked": false,
+   "file": "cam_lu.json",
+   "kb": 8,
+   "osm": "2026-12-14T12:41:58Z",
+   "sections": 10,
+   "st": "allow",
+   "ver": "20261214-53b47c47"
+  },
+  "LV": {
+   "cams": 164,
+   "checked": false,
+   "file": "cam_lv.json",
+   "kb": 23,
+   "osm": "2026-12-14T13:47:03Z",
+   "sections": 17,
+   "st": "allow",
+   "ver": "20261214-867b6f8f"
+  },
+  "MC": {
+   "checked": false,
+   "st": "allow"
+  },
+  "MD": {
+   "cams": 82,
+   "checked": false,
+   "file": "cam_md.json",
+   "kb": 9,
+   "osm": "2026-12-14T13:05:21Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-d8ce23b9"
+  },
+  "ME": {
+   "cams": 13,
+   "checked": false,
+   "file": "cam_me.json",
+   "kb": 2,
+   "osm": "2026-12-14T13:09:26Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-a762dcd6"
+  },
+  "MK": {
+   "cams": 219,
+   "checked": true,
+   "file": "cam_mk.json",
+   "fine": {
+    "en": "a fine (amount not confirmed)",
+    "pl": "mandat (wysokość niepotwierdzona)",
+    "ru": "штраф (размер не подтверждён)"
+   },
+   "kb": 24,
+   "osm": "2026-12-14T13:13:28Z",
+   "sections": 0,
+   "st": "risk",
+   "ver": "20261214-7c07689c"
+  },
+  "MT": {
+   "cams": 21,
+   "checked": false,
+   "file": "cam_mt.json",
+   "kb": 3,
+   "osm": "2026-12-14T12:50:05Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-31f658c9"
+  },
+  "NL": {
+   "cams": 901,
+   "checked": true,
+   "file": "cam_nl.json",
+   "kb": 115,
+   "osm": "2026-12-14T11:48:51Z",
+   "sections": 78,
+   "st": "allow",
+   "ver": "20261214-0da374a4"
+  },
+  "NO": {
+   "cams": 402,
+   "checked": false,
+   "file": "cam_no.json",
+   "kb": 57,
+   "osm": "2026-12-14T12:23:36Z",
+   "sections": 63,
+   "st": "allow",
+   "ver": "20261214-8b828b62"
+  },
+  "PL": {
+   "cams": 626,
+   "checked": true,
+   "file": "cam_pl.json",
+   "kb": 139,
+   "osm": "2026-12-14T08:59:48Z",
+   "sections": 233,
+   "st": "allow",
+   "ver": "20261214-b4667271"
+  },
+  "PT": {
+   "cams": 277,
+   "checked": true,
+   "file": "cam_pt.json",
+   "kb": 41,
+   "osm": "2026-12-14T11:56:04Z",
+   "sections": 37,
+   "st": "allow",
+   "ver": "20261214-4b40d53a"
+  },
+  "RO": {
+   "cams": 353,
+   "checked": false,
+   "file": "cam_ro.json",
+   "kb": 46,
+   "osm": "2026-12-14T12:06:27Z",
+   "sections": 28,
+   "st": "allow",
+   "ver": "20261214-f7b29f7b"
+  },
+  "RS": {
+   "cams": 462,
+   "checked": false,
+   "file": "cam_rs.json",
+   "kb": 59,
+   "osm": "2026-12-14T13:17:34Z",
+   "sections": 6,
+   "st": "allow",
+   "ver": "20261214-36bd0657"
+  },
+  "SE": {
+   "cams": 2475,
+   "checked": true,
+   "file": "cam_se.json",
+   "kb": 244,
+   "osm": "2026-12-14T11:58:08Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-71cd06e1"
+  },
+  "SI": {
+   "cams": 277,
+   "checked": false,
+   "file": "cam_si.json",
+   "kb": 33,
+   "osm": "2026-12-14T12:13:31Z",
+   "sections": 3,
+   "st": "allow",
+   "ver": "20261214-64b2e867"
+  },
+  "SK": {
+   "cams": 65,
+   "checked": true,
+   "file": "cam_sk.json",
+   "fine": {
+    "en": "a fine (amount not confirmed)",
+    "pl": "mandat (wysokość niepotwierdzona)",
+    "ru": "штраф (размер не подтверждён)"
+   },
+   "kb": 7,
+   "osm": "2026-12-14T13:49:06Z",
+   "sections": 0,
+   "st": "risk",
+   "ver": "20261214-44b6942d"
+  },
+  "SM": {
+   "checked": false,
+   "st": "allow"
+  },
+  "TR": {
+   "cams": 795,
+   "checked": true,
+   "file": "cam_tr.json",
+   "fine": {
+    "en": "up to ₺185,000 (unclear for apps)",
+    "pl": "do 185 000 ₺ (dla aplikacji niejasne)",
+    "ru": "до 185 000 ₺ (для приложений не ясно)"
+   },
+   "kb": 87,
+   "osm": "2026-12-14T13:26:38Z",
+   "sections": 12,
+   "st": "risk",
+   "ver": "20261214-5962d0d9"
+  },
+  "UA": {
+   "cams": 688,
+   "checked": false,
+   "file": "cam_ua.json",
+   "kb": 76,
+   "osm": "2026-12-14T13:18:36Z",
+   "sections": 0,
+   "st": "allow",
+   "ver": "20261214-e54c4c58"
+  },
+  "XK": {
+   "checked": false,
+   "st": "allow"
+  }
+ },
  "updated": "2026-12-14",
- "allowed": [
-  "PL"
- ],
- "banned": [
-  "DE",
-  "CH",
-  "FR",
-  "AT",
-  "BE",
-  "CY",
-  "MK",
-  "LI",
-  "TR"
- ],
- "files": {
-  "PL": "cam_pl.json"
- }
+ "v": 2
 }
