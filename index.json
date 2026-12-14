@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "updated": "2026-12-14",
+ "allowed": [
+  "PL"
+ ],
+ "banned": [
+  "DE",
+  "CH",
+  "FR",
+  "AT",
+  "BE",
+  "CY",
+  "MK",
+  "LI",
+  "TR"
+ ],
+ "files": {
+  "PL": "cam_pl.json"
+ }
+}
